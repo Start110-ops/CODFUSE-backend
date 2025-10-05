@@ -910,13 +910,6 @@ language=`javascript`
 
 ////// routes  ///////
 
-app.get('/health', (req, res) => {
-    res.status(200).json({ 
-        status: 'OK', 
-        timestamp: new Date().toISOString(),
-        uptime: process.uptime()
-    });
-});
 
 app.post("/api/start_trial", async (req,res)=>{
 
@@ -1092,6 +1085,15 @@ app.post("/api/execute",(req,res)=>{
     
 
 })
+
+
+app.get('/health', (req, res) => {
+    res.status(200).json({ 
+        status: 'OK', 
+        timestamp: new Date().toISOString(),
+        uptime: process.uptime()
+    });
+});
 
 
 
