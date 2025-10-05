@@ -991,7 +991,8 @@ app.post("/api/start_trial", async (req,res)=>{
 
     user.isProUser = false;
     user.trialStarted = new Date();
-    user.trialEnds = new Date(user.trialStarted.getTime() + 2*60*1000); // 2 minutes
+    user.trialEnds = new Date(user.trialStarted.getTime() + 7*24*60*60*1000); // 7 days
+    
 
     user.hasUsedTrial = true;
 
